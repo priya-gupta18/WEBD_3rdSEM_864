@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Registration</h1>
+
+    <form id="registerForm">
+
+        <input type="text"
+               name="name"
+               placeholder="Full Name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Email"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Password"
+               minlength="6"
+               required>
+
+        <input type="text"
+               name="course"
+               placeholder="Course"
+               required>
+
+        <input type="number"
+               name="age"
+               placeholder="Age"
+               min="16">
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+    <p>Already registered?
+        <a href="login.html">Login</a>
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

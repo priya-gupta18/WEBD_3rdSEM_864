@@ -1,7 +1,26 @@
 {
   "dependencies": {
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "express-graphql": "^0.12.0",
     "graphql": "^15.10.3"
-  }
+  },
+  "name": "webd-3rd-sem",
+  "version": "1.0.0",
+  "description": "Wed designing sem 3rd",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priya-gupta18/WEBD_3rdSEM_864.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/priya-gupta18/WEBD_3rdSEM_864/issues"
+  },
+  "homepage": "https://github.com/priya-gupta18/WEBD_3rdSEM_864#readme"
 }

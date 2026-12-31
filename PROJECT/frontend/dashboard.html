@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | CampusConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>CampusConnect</h2>
+
+        <button id="logoutButton">Logout</button>
+    </nav>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+
+        <h1 id="welcomeTitle">Welcome Student!</h1>
+
+        <!-- Student Profile -->
+        <div class="card">
+
+            <h2>My Profile</h2>
+
+            <form id="profileForm">
+
+                <input
+                    type="text"
+                    id="profileName"
+                    name="name"
+                    placeholder="Enter Name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="profileCourse"
+                    name="course"
+                    placeholder="Enter Course"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="profileAge"
+                    name="age"
+                    placeholder="Enter Age"
+                >
+
+                <button type="submit">
+                    Update Profile
+                </button>
+
+            </form>
+
+            <p id="profileEmail"></p>
+
+            <p id="profileMessage"></p>
+
+        </div>
+
+        <!-- Add Assignment -->
+        <div class="card">
+
+            <h2>Add Assignment</h2>
+
+            <form id="assignmentForm">
+
+                <input
+                    type="text"
+                    name="title"
+                    placeholder="Assignment Title"
+                    required
+                >
+
+                <input
+                    type="text"
+                    name="subject"
+                    placeholder="Subject Name"
+                    required
+                >
+
+                <textarea
+                    name="description"
+                    placeholder="Assignment Description"
+                ></textarea>
+
+                <label>Due Date:</label>
+
+                <input
+                    type="date"
+                    name="dueDate"
+                    required
+                >
+
+                <button type="submit">
+                    Add Assignment
+                </button>
+
+            </form>
+
+            <p id="assignmentMessage"></p>
+
+        </div>
+
+        <!-- Assignment List -->
+        <div class="card">
+
+            <h2>My Assignments</h2>
+
+            <p>
+                Total Assignments:
+                <span id="assignmentCount">0</span>
+            </p>
+
+            <button id="refreshAssignments">
+                Refresh Assignments
+            </button>
+
+            <div id="assignmentList"></div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    color: #17233d;
+}
+
+nav {
+    background: #243b80;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #243b80;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #3559d8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.btn:hover, button:hover {
+    background: #193da8;
+}
+
+.container {
+    width: 380px;
+    max-width: 90%;
+    margin: 70px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #ccc;
+    text-align: center;
+}
+
+.container h1 {
+    margin-bottom: 25px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.dashboard {
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.dashboard h1 {
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #243b80;
+}
+
+.assignment-item {
+    border-top: 1px solid #ddd;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #243b80;
+    color: white;
+}
+
+@media(max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .dashboard {
+        padding: 15px;
+    }
+
+}
